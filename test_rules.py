@@ -3,14 +3,15 @@ import pytest
 from rules import can_create, order_status
 
 LIMIT_CASES = [
-    (3, 150, True),
-    (2,100,True),
-    (2,99,False)
+    (3, 150, True), # example: normal order
+    (2,100,True), # TC1
+    (2,99,False) # TC2
 ]
 
 SPECIAL_CASES = [
-    (150, "ready"),
-    (99,"on_hold")
+    (150, "ready"), # example: total well above the minimum
+    (99,"on_hold"), # TC3
+    (100,"ready") # TC4
 ]
 
 
