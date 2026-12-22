@@ -2,24 +2,14 @@ import pytest
 
 from rules import can_create, order_status
 
-# ------------------------------------------------------------
-# YOUR TEST CASES
-# Each line is one test case (see 2.2 in the workbook).
-# Write the inputs, then the expected result, then # and the case ID.
-# Add TC1-TC2 to LIMIT_CASES and TC3-TC4 to SPECIAL_CASES.
-# ------------------------------------------------------------
-
-# can_create(people, total_sar)  ->  True or False
 LIMIT_CASES = [
     (3, 150, True),
-    ()  # example: normal order
-    # add TC1 and TC2 here, one per line
+    (2,100,True)
 ]
 
-# order_status(total_sar)  ->  "ready" or "on_hold"
 SPECIAL_CASES = [
-    (150, "ready"),  # example: total well above the minimum
-    # add TC3 and TC4 here, one per line
+    (150, "ready"),
+
 ]
 
 
