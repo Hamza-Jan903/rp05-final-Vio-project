@@ -10,7 +10,7 @@ LIMIT_CASES = [
 
 SPECIAL_CASES = [
     (150, "ready"),
-
+    (99,"on_hold")
 ]
 
 
