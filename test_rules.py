@@ -4,7 +4,8 @@ from rules import can_create, order_status
 
 LIMIT_CASES = [
     (3, 150, True),
-    (2,100,True)
+    (2,100,True),
+    (2,99,False)
 ]
 
 SPECIAL_CASES = [
